@@ -38,3 +38,6 @@ public class Q2 {
         return dummy.next;
 }
 }
+
+
+
